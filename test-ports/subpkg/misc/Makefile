@@ -1,3 +1,4 @@
+SUBDIR += pciids
 SUBDIR += subpkg-dep
 SUBDIR += subpkg-plain
 
