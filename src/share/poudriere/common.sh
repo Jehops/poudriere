@@ -7195,7 +7195,7 @@ deps_fetch_vars() {
 	no) ;;
 	*)
 		if have_ports_feature SUBPACKAGES; then
-			_changed_deps="LIB_DEPENDS_ALL _lib_depends RUN_DEPENDS_ALL _run_depends"
+			_changed_deps="LIB_DEPENDS${_origin_subpkg:+.${_origin_subpkg}} _lib_depends RUN_DEPENDS${_origin_subpkg:+.${_origin_subpkg}} _run_depends"
 		else
 			_changed_deps="LIB_DEPENDS _lib_depends RUN_DEPENDS _run_depends"
 		fi
